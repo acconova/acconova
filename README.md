@@ -18,21 +18,21 @@
 - **Zero-Hardware Attendance:** Mobile GPS geofenced selfie check-ins with mock-location checks, shared tablet face-recognition kiosks, rotational shift rosters, and automated overtime/grace rules ([Attendance Tracking](https://acconova.in/attendance-tracking/)).
 - **Leave Rules & Employee Self-Service:** Casual, Sick, and Earned Leave accruals, sandwich-rule enforcement, regional holiday calendars, payslip & tax declaration portal, and internal helpdesk tickets ([Leave Management](https://acconova.in/leave-management-software/) | [Employee Self-Service](https://acconova.in/self-service-portal/)).
 - **Employee Lifecycle & Governance:** Digital self-onboarding, PAN/Aadhaar KYC records, IT asset tracking, hiring (ATS), OKRs & appraisals, multi-company branch controls, and Nova AI assistance ([Employee Management](https://acconova.in/employee-management-software-india/) | [HRMS ERP](https://acconova.in/hrms-erp/)).
+- **Industry Solutions & Comparisons:** [HR Software for Retail](https://acconova.in/hr-software-for-retail/) | [HRMS for Manufacturing](https://acconova.in/hrms-software-for-manufacturing/) | [AccoNova vs Keka vs Zoho vs greytHR](https://acconova.in/compare-hrms-keka-zoho-alternative/)
 
 ---
 
-## Free Indian Payroll Calculators
-- [CTC to In-Hand Salary Calculator](https://acconova.in/ctc-calculator/)
-- [EPF & EPS Calculator](https://acconova.in/epf-calculator/)
-- [State Professional Tax Calculator](https://acconova.in/pt-calculator/)
-- [Free Payslip Generator](https://acconova.in/payslip-generator/)
+## Free Indian Payroll Calculators & Compliance Guides
+- [CTC to In-Hand Salary Calculator](https://acconova.in/ctc-calculator/) | [EPF & EPS Calculator](https://acconova.in/epf-calculator/) | [State PT Calculator](https://acconova.in/pt-calculator/) | [Salary TDS Calculator](https://acconova.in/tds-calculator/)
+- [HRA Calculator](https://acconova.in/hra-calculator/) | [Gratuity Calculator](https://acconova.in/gratuity-calculator/) | [Bonus Calculator](https://acconova.in/bonus-calculator/) | [Leave Encashment](https://acconova.in/leave-encashment-calculator/) | [Notice Period](https://acconova.in/notice-period-calculator/) | [Free Payslip Generator](https://acconova.in/payslip-generator/)
+- **Compliance Guides:** [Payroll Knowledge Hub](https://acconova.in/blog/) | [EPFO ECR `#~#` Guide](https://acconova.in/blog/how-to-automate-epf-ecr-generation-and-payroll-compliance-in-india/) | [ESIC Form 6 Guide](https://acconova.in/blog/esi-scheme-compliance-guide-wage-limits-form6/) | [F&F Settlement Guide](https://acconova.in/blog/fnf-settlement-calculation-guide-indian-labour-laws/) | [State PT Slabs](https://acconova.in/blog/state-wise-professional-tax-slabs-due-dates-india/)
 
 ---
 
-## Company & Support
+## Company, Profiles & Support
 
 - **Legal Entity:** AccoNova Technologies (Founder & CEO: Ajay Kumar Thakur)
 - **Registered Office:** Ward No. 09, Vill. Yadupatti, Charaut, Sitamarhi, Bihar - 843319, India
 - **Operations Base:** Noida, Uttar Pradesh (Delhi NCR), India
 - **Contact:** `hello@acconova.in` | `+91 91283 64254` | [Contact Us](https://acconova.in/contact/)
-- **Support Response:** Instant automated ticket confirmation with human team follow-up within 2 hours (Mon-Sat, 9:00 AM-6:00 PM IST).
+- **Official Profiles:** [LinkedIn](https://www.linkedin.com/in/acconova-in-3b6249405/) | [YouTube](https://www.youtube.com/@acconovaofficial) | [Crozdesk](https://crozdesk.com/software/acconova-hrms-payroll) | [G2](https://www.g2.com/products/acconova-hrms/reviews) | [SaaSHub](https://www.saashub.com/acconova) | [About.me](https://about.me/acconova)
