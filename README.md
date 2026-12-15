@@ -12,6 +12,18 @@
 
 ---
 
+## Verified Product Screenshots
+
+| HR Command Center | Automated Payroll Engine |
+|---|---|
+| ![AccoNova HR Command Center](https://raw.githubusercontent.com/acconova/Acconova.in/main/assets/screenshots/01-AccoNova-HR-Command-Center.jpg) | ![AccoNova Payroll Engine](https://raw.githubusercontent.com/acconova/Acconova.in/main/assets/screenshots/02-AccoNova-Payroll-Engine-Compliance.jpg) |
+
+| Form 16 & TDS Compliance | Employee Self-Service Payslips |
+|---|---|
+| ![AccoNova Form 16 & TDS](https://raw.githubusercontent.com/acconova/Acconova.in/main/assets/screenshots/03-AccoNova-Form16-TDS-Management.jpg) | ![AccoNova Employee Payslips](https://raw.githubusercontent.com/acconova/Acconova.in/main/assets/screenshots/06-AccoNova-Employee-ESS-Payslips.jpg) |
+
+---
+
 ## Core Capabilities
 
 - **Indian Statutory Payroll:** Monthly salary runs with EPFO ECR upload files, ESIC contribution sheets, 28-state & UT Professional Tax slabs, Old vs. New Tax Regime TDS (Section 115BAC), password-protected bulk payslips, Form 16 Part A & B PDFs, and Full & Final settlements ([Payroll Management](https://acconova.in/payroll-management/)).
